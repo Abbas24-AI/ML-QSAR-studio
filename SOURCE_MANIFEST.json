@@ -1,0 +1,172 @@
+{
+  "version": "2.1.0",
+  "license": "MIT",
+  "source_manifest_sha256": "46a78c57d4ea0f6ff1ba750f02f3d76e5e92af47a8618c67b4e8afb458646e29",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1067,
+      "sha256": "e8bd5facdd7594c2c4891262d0268470525b8ae21c2752560df89df59050047a"
+    },
+    {
+      "path": "MANUAL.md",
+      "bytes": 21087,
+      "sha256": "283dbe3a2142cc8f8793b1725472d0819887489040ff0ac8b40e461e518bf7a4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2734,
+      "sha256": "6086131eaad730badc34ef74565b64b2917ce13e413040e619b946e9991491bf"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "bytes": 1015,
+      "sha256": "c154b63e18459b322d14ca9525f65f1cfef15cdb34a9cebba65b6bbb750ab7e6"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 562,
+      "sha256": "1e362125e6a959fa9a097628241f3364e6c2a2b72807df32f1d5106b532f8e99"
+    },
+    {
+      "path": "qsar_gui/__init__.py",
+      "bytes": 450,
+      "sha256": "84f18a0995ea61cdf06ba3d8b466f15cafbf8ec1444b4339a38896b0e3c22d7f"
+    },
+    {
+      "path": "qsar_gui/__main__.py",
+      "bytes": 30,
+      "sha256": "71837522fdbc7a090e37a24901d50f26ecbe0be17aa7c2af5a4ee962f3e986c1"
+    },
+    {
+      "path": "qsar_gui/app.py",
+      "bytes": 748,
+      "sha256": "31e3c9e15fc1e285545d27b03f10e4c28ccdb0c9cc010991add2c14ab5465a53"
+    },
+    {
+      "path": "qsar_gui/assets/app_icon.png",
+      "bytes": 48645,
+      "sha256": "de6bc9a0364ca42587a36e39550257c0e17989baa85c3c085f645853c14f60a2"
+    },
+    {
+      "path": "qsar_gui/assets/sunway_fmls_sbmdc_banner.png",
+      "bytes": 264522,
+      "sha256": "62ea944638bc6fc07c1841305eb254e3b0b74e4d385a78b9b6580cadec44fdc8"
+    },
+    {
+      "path": "qsar_gui/assets/sunway_university.png",
+      "bytes": 139966,
+      "sha256": "44ca883100fcc1115b73f0496a01316e8dd14f670b76e9d3b2e661a8f212d0ad"
+    },
+    {
+      "path": "qsar_gui/backend/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "qsar_gui/backend/config.py",
+      "bytes": 4317,
+      "sha256": "3efb4c49e143e8e6d494bd76ebb8bef0622eb6b0c6de183e5119e896fd5c0c6e"
+    },
+    {
+      "path": "qsar_gui/backend/data.py",
+      "bytes": 13784,
+      "sha256": "31a81227af44b61c2824bd9b920e7dcd61fc6751b47d97bc9666cdbbcd2fb14e"
+    },
+    {
+      "path": "qsar_gui/backend/features.py",
+      "bytes": 20758,
+      "sha256": "0c80c08e30605e5849c9c21ec3c6d5e92b42769632d4cf23ac9c717c592ad4f7"
+    },
+    {
+      "path": "qsar_gui/backend/figures.py",
+      "bytes": 13210,
+      "sha256": "18ee8784c020b67c6211ae53523c0c642b550fd0351c58de45d877931b863704"
+    },
+    {
+      "path": "qsar_gui/backend/gpu.py",
+      "bytes": 3928,
+      "sha256": "ea0addd7cf3715b18ac34526cc292275789ff25a6bb5ad378b2b125a611df9f8"
+    },
+    {
+      "path": "qsar_gui/backend/io_utils.py",
+      "bytes": 1226,
+      "sha256": "41baac224758d5f248336db012f70a22e9e9f187719a59c38ae63a1fab4bf281"
+    },
+    {
+      "path": "qsar_gui/backend/models.py",
+      "bytes": 12633,
+      "sha256": "9f383284aba61d753a8bde53d7e6865b212d1b031b3a4203c6b823f026190ee8"
+    },
+    {
+      "path": "qsar_gui/backend/notebook_adapter.py",
+      "bytes": 247,
+      "sha256": "356279100f08ba04445ca4e257374c33413fc88e5114718375847ad9d29f9223"
+    },
+    {
+      "path": "qsar_gui/backend/pipeline.py",
+      "bytes": 32848,
+      "sha256": "882f2fe751ac8e245bf99535bfe75d9ae3fb34cf7e6bb868438403f722f1e711"
+    },
+    {
+      "path": "qsar_gui/backend/pipeline_fixed.py",
+      "bytes": 178,
+      "sha256": "f0e055397f847b88fc499f99bfce3dd820fdb2d414b3be887caaf532a313e5cb"
+    },
+    {
+      "path": "qsar_gui/backend/pipeline_runner.py",
+      "bytes": 661,
+      "sha256": "f34106274c49a0e53c3b9a9c0e12c5322182fefdf4a8f4ab6ac80c061c15577c"
+    },
+    {
+      "path": "qsar_gui/backend/predictor.py",
+      "bytes": 3527,
+      "sha256": "ce869c5a27eea02f2bb79fc4576f395bbe40fb3337648e7cfe1073a4610cea43"
+    },
+    {
+      "path": "qsar_gui/backend/validation.py",
+      "bytes": 10587,
+      "sha256": "b0e122442ab0e77813bc40ad3723d373242d64e5b4ace7995f0d4956ce413b3e"
+    },
+    {
+      "path": "qsar_gui/cli.py",
+      "bytes": 4309,
+      "sha256": "e1085d519f88e0ce42158c67e980503fe6cfae05b89a22ec5a42181ca9871252"
+    },
+    {
+      "path": "qsar_gui/ui/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "qsar_gui/ui/main_window.py",
+      "bytes": 44948,
+      "sha256": "813313fddfff799465ebe0cff549cd5299aa667d5fd8c03767281509656081b3"
+    },
+    {
+      "path": "qsar_gui/ui/resources.py",
+      "bytes": 712,
+      "sha256": "0f87c2e586ae2ecd05ddeca8d786676200088b3900d35ee16ae5c513dab7eec8"
+    },
+    {
+      "path": "qsar_gui/ui/theme.py",
+      "bytes": 1952,
+      "sha256": "95c1c34ae384cf395118289295ee4d2babc833ae8c5b75e9e4f5d794587212a1"
+    },
+    {
+      "path": "qsar_gui/ui/worker.py",
+      "bytes": 1962,
+      "sha256": "5f0ce5c1882647bd42d8f5bc6330a0c93f0062aa8c77a15bf1b0670d036df33a"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 239,
+      "sha256": "8ec9d2edca0117685957fe0729012ae8a0f0572ed5b9a1cf9348612d5172db74"
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "bytes": 10335,
+      "sha256": "5d0219f9a2731e9884857b7713ad25814560b34fd98e55377ff67450cc838e0b"
+    }
+  ]
+}

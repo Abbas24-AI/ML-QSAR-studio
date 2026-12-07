@@ -1,59 +1,50 @@
-# AutoML-QSAR GUI (Automated Struture Activity Modeling)
+# ML-QSAR Studio
 
-This project turns your AutoML-QSAR notebook/pipeline into a desktop GUI with:
-- Project setup (output directory, ChEMBL ID, activity type)
-- Feature selection (2D/3D/FP and combinations)
-- Model selection (RF/XGB/LGBM/etc + stacking; optional GNN)
-- Training with live log streaming
-- Auto-save all publication figures/tables (same as your pipeline)
-- Save best model as `best_model.pkl`
-- Load model and predict pIC50 for new SMILES
+Automated machine-learning QSAR for drug discovery: build, validate and apply activity models from a ChEMBL target or your own data file, through a PyQt6 desktop interface.
 
-## Quick start
+Developed by Dr. Abbas Khan, Sunway Biofunctional Molecules Discovery Centre (SBMDC), Faculty of Medical & Life Sciences, Sunway University, Malaysia.
 
-### 1) Create environment
+## Install and run
+
 ```bash
-conda create -n qsar-gui python=3.10 -y
-conda activate qsar-gui
+conda create -n mlqsar python=3.11 -y
+conda activate mlqsar
 pip install -r requirements.txt
+python -m qsar_gui
 ```
 
-### 2) Run the app
-```bash
-python -m qsar_gui.app
+## What it does
+
+- Data from ChEMBL (REST API) or from your own CSV / TSV / XLSX file
+- User-defined active / inactive thresholds; regression, classification or both
+- Curation: salt stripping, canonical SMILES, replicate merging
+- Five feature categories with selectable options: 1D and 2D descriptors (full RDKit set, autocorrelations), 3D descriptors (shape, RDF, MoRSE, WHIM, GETAWAY, USR), twelve fingerprints, and pharmacophore features (ErG, 2D pharmacophore fingerprint); tested alone and in combination
+- Thirteen algorithms including a stacking ensemble; optional Optuna tuning
+- Scaffold split, leakage-free pipelines, model selection by cross-validation
+- Y-randomization test with cRp2 and a PASSED / NOT PASSED verdict
+- Applicability domain by similarity, leverage (Williams plot) or both; every compound labelled IN or OUT
+- Conformal prediction intervals
+- Up to 15 figures saved as 300 dpi PNG
+- NVIDIA GPU acceleration for XGBoost / LightGBM with automatic CPU fallback
+- Prediction for new SMILES with interval, class and IN / OUT domain label
+- Command line: `python -m qsar_gui.cli --help`
+
+The full instructions are in [MANUAL.md](MANUAL.md) and in the **Manual** tab of the application.
+
+## Layout
+
+```
+qsar_gui/
+  app.py, cli.py
+  backend/  config, data, features, models, validation, figures, pipeline, predictor, gpu
+  ui/       main_window, worker, theme, resources
+  assets/   Sunway University logos
+tests/      test_pipeline.py
 ```
 
-## Using your existing notebook (AutoML-QSAR.ipynb)
 
-You have two options:
+## Versioned release and license
 
-### Option A (recommended): Use the provided `pipeline_fixed.py`
-This project already includes `qsar_gui/backend/pipeline_fixed.py` (a publishability-safe version with:
-- scaffold split
-- leakage-free preprocessing
-- AD + y-scrambling + conformal metrics
-- save best model `.pkl`)
+Version 2.1.0. Original project software is distributed under the MIT license; see LICENSE and THIRD_PARTY_NOTICES.md. Canonical package directory: qsar_gui/. Start with `python -m qsar_gui` from the extracted source root after installing requirements.txt. Public release: https://github.com/Abbas24-AI/ML-QSAR-studio/releases/tag/v2.1.0. Project page: https://khanslab.io/ml-qsar-studio.html.
 
-The GUI uses this by default.
-
-### Option B: Wire directly to your notebook
-If you insist on using *your* ipynb exactly, the GUI has a "Use notebook" mode:
-- It extracts code cells from the ipynb and executes them in a sandbox namespace.
-- It then sets `CONFIG` values and calls `main()`.
-
-**Note:** Notebook mode can run end-to-end, but feature/model selection depends on CONFIG hooks;
-if your notebook doesn't support them, it will still run all features/models.
-
-## Outputs (in your chosen project directory)
-- `raw_data.csv`
-- `2d_descriptors.csv`, `3d_descriptors.csv`, `fingerprints.npy`
-- `enhanced_results.json`
-- `comprehensive_results.png`
-- `residual_analysis_<feature_set>.png`
-- `best_model.pkl` (saved by GUI button or auto-save)
-- `best_model_meta.json`
-
-## Packaging
-```bash
-pyinstaller --onefile --windowed -n AutoMLQSAR qsar_gui/app.py
-```
+The release provides source code, not a standalone installer. The six-target manuscript benchmark used additional study scripts for training-derived thresholds and exact balancing; these are not automatic GUI features. The benchmark evaluates predictions, not clinical use, prospective accuracy or usability. See RELEASE_NOTES.md for validation scope.
